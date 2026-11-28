@@ -31,12 +31,48 @@
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <h1>Sell Your Car In A Flash</h1>
-    <p>A top-tier cash offer without the hassle. All within 24 hours.</p>
-    <a class="btn" href="/contact-form/">Get An Instant Offer</a>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-tag">Gold Coast · Brisbane · QLD-wide</div>
+      <h1>Sell Your Car <span>In A Flash</span></h1>
+      <p>A top-tier cash offer without the hassle. All within 24 hours.</p>
+      <ul class="hero-ticks">
+        <li>No fees, ever</li>
+        <li>Paid within 24 hours</li>
+        <li>Free next-day pickup</li>
+        <li>Any car, any condition</li>
+      </ul>
+    </div>
+    <form class="quick" name="quick-offer" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+      <input type="hidden" name="form-name" value="quick-offer">
+      <p class="hp"><label>Leave empty <input name="company"></label></p>
+      <h2>Get your free offer</h2>
+      <p class="quick-sub">Takes 30 seconds. No obligation.</p>
+      <div class="quick-row">
+        <div class="rego-wrap"><label for="q-rego">Rego</label><input id="q-rego" name="rego" placeholder="ABC123" autocomplete="off" required></div>
+        <div><label for="q-state">State</label>
+          <select id="q-state" name="state"><option>QLD</option><option>NSW</option><option>VIC</option><option>SA</option><option>WA</option><option>TAS</option><option>NT</option><option>ACT</option></select></div>
+      </div>
+      <label for="q-car">Make &amp; model</label>
+      <input id="q-car" name="make_model" placeholder="e.g. 2017 Toyota Hilux SR5" required>
+      <div class="quick-row">
+        <div><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required></div>
+        <div><label for="q-phone">Mobile</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      </div>
+      <button class="btn" type="submit">Get My Cash Offer →</button>
+      <p class="quick-alt">Want to add photos or more detail? <a href="/contact-form/">Use the full form</a></p>
+    </form>
   </div>
   <div class="hero-cars"><img src="/img/cars.jpg" alt="Cars we buy" width="550" height="230"></div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div><b>$0</b><span>Fees or commissions</span></div>
+    <div><b>24h</b><span>From offer to paid</span></div>
+    <div><b>Free</b><span>Next-day pickup</span></div>
+    <div><b>Any</b><span>Make, model or condition</span></div>
+  </div>
 </section>
 
 <section class="about">
